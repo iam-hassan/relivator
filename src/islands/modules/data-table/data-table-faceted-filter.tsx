@@ -19,7 +19,7 @@ import {
   PopoverTrigger
 } from "~/islands/primitives/popover";
 import { Separator } from "~/islands/primitives/separator";
-import { cn } from "~/utils/server/fmt";
+import { cn } from "~/utils/server/utils";
 import { type Option } from "~/utils/types/store-main";
 
 interface DataTableFacetedFilter<TData, TValue> {
