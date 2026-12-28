@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@reliverse](https://github.com/reliverse) in [reliverse/relivator](https://github.com/reliverse/relivator).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # 🏬 relivator • next.js ecommerce starter
 
 [demo](https://relivator.com) — [sponsor](https://github.com/sponsors/blefnk) — [discord](https://discord.gg/Pb8uKbwpsJ) — [github](https://github.com/blefnk/relivator) — [docs](https://deepwiki.com/blefnk/relivator-nextjs-template)
